@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結する写真からカロリー計算アプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/photo-calorie/
+
+## ライセンス
+
+[MIT License](LICENSE)
